@@ -14,3 +14,5 @@ toggle.addEventListener('click', () => {
 nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
   nav.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false');
 }));
+
+const modelDialog=document.querySelector("#model-dialog");document.querySelector(".model-open")?.addEventListener("click",()=>modelDialog.showModal());modelDialog?.querySelector("[data-close]")?.addEventListener("click",()=>modelDialog.close());modelDialog?.addEventListener("click",event=>{if(event.target===modelDialog)modelDialog.close()});
