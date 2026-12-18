@@ -1,18 +1,22 @@
-# Lin Studio 作品集网站
+# 王维超个人作品集
 
-这是一个原生 HTML/CSS/JavaScript 的静态个人作品集网站，无需安装依赖或构建。
+公开站点：[https://666wwc.github.io/lin-studio-portfolio/](https://666wwc.github.io/lin-studio-portfolio/)
+
+原生 HTML / CSS / JavaScript 静态网站，无需安装依赖或构建。工作区目录：`E:\portfolio-site`。
 
 ## 本地预览
 
 双击 `index.html`，或在本目录运行 `npx serve .`。
 
-## 个性化
+## 更新作品
 
-- 将页面中的 `Lin` / `LIN STUDIO` 换成你的名字或品牌。
-- 搜索 `hello@example.com`，替换为自己的联系邮箱。
-- 当前作品卡片使用 CSS 绘制的概念预览图。若要展示真实作品，可将截图放进本目录并把卡片预览替换为 `<img src="images/作品名.jpg" alt="作品名">`，再在 `style.css` 为图片设 `width:100%;height:100%;object-fit:cover`。
-- 编辑 `index.html` 中每张作品卡片的标题、介绍、年份、分类。
+- 在 `index.html` 更新作品标题、说明、分类和联系信息。
+- 图片放到 `images`，卡片里的缩略图路径指向相应文件。
+- 当前已收录 Unity 游戏《封锁区：异变清扫》、8 个 ZBrush 项目和 3ds Max 项目《12.5》。ZBrush/Max 原始工程文件保存在本机，不会随网页公开上传；网站只展示压缩后的预览图。
+- 《乔巴纳》卡片的正视图可点击查看，卡片下方还提供侧视和背视图。
+- 《黎明1》《龙》《亚比兽》《奶龙》《牛由果》《兔子2》目前只有项目名称与本地工程文件，没有可用截图；上传相应渲染图后可以替换文字封面。
+- 当前 3D 建模卡片来自 `.max` 文件，因此标注为 3ds Max。若需展示 Maya 的具体作品，可再补充 Maya 工程的封面。
 
-## 发布到公网
+## 发布
 
-将此目录上传到 GitHub，然后在仓库 Settings → Pages 中启用 GitHub Pages（Deploy from a branch，选择 main / root），完成后即可获得公开的 `https://<用户名>.github.io/<仓库名>/` 网址。也可将整个目录拖放到 Netlify Drop 发布。
+网站通过 GitHub Pages 发布。修改内容后提交并推送到 `main` 分支即可自动更新公开站点。
